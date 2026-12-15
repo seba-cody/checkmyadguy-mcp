@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.seba-cody/checkmyadguy-mcp",
+  "title": "Check My Ad Guy — Local Business Ads, GBP & AI Visibility Auditor",
+  "description": "Free, zero-key remote MCP server (12 read-only tools) for live local service-business website ad-readiness, 10-check Storefront & SAB Google Business Profile forensic audits, mobile PageSpeed, Google/Map Pack/Bing rankings, 3-model AI visibility (Gemini + ChatGPT + Claude), directory NAP checks, and 6-report Google Ads CSV waste forensics.",
+  "repository": {
+    "url": "https://github.com/seba-cody/checkmyadguy-mcp",
+    "source": "github"
+  },
+  "version": "2.4.0",
+  "websiteUrl": "https://checkmyadguy.com/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://checkmyadguy.com/mcp"
+    }
+  ]
+}
