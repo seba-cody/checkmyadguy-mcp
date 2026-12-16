@@ -62,8 +62,9 @@ claude mcp add --transport http checkmyadguy https://checkmyadguy.com/mcp
 }
 ```
 
-### ChatGPT Custom GPT Actions (OpenAPI 3.1)
-Import `https://checkmyadguy.com/openapi.json` directly under **Configure → Actions → Import from URL** (Authentication: **None**). All 17 read-only operations set `"x-openai-isConsequential": false` so users can safely click **Always Allow**; only `/api/teardown` (which emails a human) is marked consequential. See [`examples/chatgpt-custom-gpt.md`](./examples/chatgpt-custom-gpt.md) for ready-to-paste GPT instructions.
+### ChatGPT Connectors (Remote MCP) & OpenAPI 3.1
+- **ChatGPT Remote MCP Connector:** In ChatGPT, open **Settings → Connectors → Add Connector**, set URL to `https://checkmyadguy.com/mcp` and Authentication to **None**.
+- **OpenAPI 3.1 Spec (Direct Tool Calling / Agents):** `https://checkmyadguy.com/openapi.json` — zero API key; all 17 read-only operations declare `"x-openai-isConsequential": false`, while only `/api/teardown` (emailing a human) is marked consequential. See [`examples/chatgpt-custom-gpt.md`](./examples/chatgpt-custom-gpt.md) for ready-to-paste system prompt instructions.
 
 ---
 

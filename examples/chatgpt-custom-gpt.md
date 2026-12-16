@@ -1,6 +1,6 @@
-# ChatGPT Custom GPT Setup (OpenAPI 3.1 Action)
+# ChatGPT Remote MCP Connector & OpenAPI 3.1 System Prompt
 
-Use this ready-to-paste configuration to create a free public Custom GPT in the ChatGPT Explore Store backed by `https://checkmyadguy.com/openapi.json` (zero API key required).
+*(Note: OpenAI retired legacy Custom GPT creation on December 11, 2026 in favor of **ChatGPT Connectors / Remote MCP** and OpenAI API tool calling. Connect directly via `https://checkmyadguy.com/mcp` in ChatGPT **Settings → Connectors**, or import `https://checkmyadguy.com/openapi.json` in any OpenAPI-compatible agent or ChatGPT Project.)*
 
 ## Name
 `Check My Ad Guy — Google Ads, GBP & AI Auditor`

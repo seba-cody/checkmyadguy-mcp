@@ -7,8 +7,25 @@
     "url": "https://github.com/seba-cody/checkmyadguy-mcp",
     "source": "github"
   },
-  "version": "2.4.0",
+  "version": "2.4.1",
   "websiteUrl": "https://checkmyadguy.com/",
+  "icons": [
+    {
+      "src": "https://checkmyadguy.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    },
+    {
+      "src": "https://checkmyadguy.com/favicon-48x48.png",
+      "mimeType": "image/png",
+      "sizes": ["48x48"]
+    },
+    {
+      "src": "https://checkmyadguy.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
