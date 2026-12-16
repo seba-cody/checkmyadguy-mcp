@@ -1,5 +1,7 @@
 # Check My Ad Guy — Free Remote MCP Server & OpenAPI Diagnostic API
 
+[![mcptry](https://mcptry.com/badge/io.github.seba-cody/checkmyadguy-mcp)](https://mcptry.com/servers/io.github.seba-cody/checkmyadguy-mcp)
+
 **Zero-key, zero-login remote Model Context Protocol (MCP) server (12 read-only tools) and OpenAPI 3.1 API for auditing local service-business Google Ads, Google Business Profiles (Storefronts & SABs), AI Visibility (Gemini + ChatGPT + Claude), Mobile PageSpeed, Live Local Search Rankings, and Google Ads CSV exports.**
 
 - **Live MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://checkmyadguy.com/mcp`
