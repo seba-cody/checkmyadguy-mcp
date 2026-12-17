@@ -2,12 +2,12 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.seba-cody/checkmyadguy-mcp",
   "title": "Check My Ad Guy — Local Business Ads, GBP & AI Visibility Auditor",
-  "description": "Free zero-key MCP: 12 live Google Ads, GBP (SAB), Maps, PageSpeed & AI visibility audit tools.",
+  "description": "Free zero-key MCP: 15 live Ads, GBP (SAB), Maps Geo-Grid, CrUX Speed & AI visibility audit tools.",
   "repository": {
     "url": "https://github.com/seba-cody/checkmyadguy-mcp",
     "source": "github"
   },
-  "version": "2.4.1",
+  "version": "2.5.0",
   "websiteUrl": "https://checkmyadguy.com/",
   "icons": [
     {
